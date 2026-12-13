@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the Masfoofa coming-soon site. Run: python3 build.py"""
+"""Builds the Masfoofa home page. Run: python3 build.py"""
 import math
 from doodles import FILTERS, dna, protein, matrix, laptop, cell, kidsun, arrow
 BASE = "https://masfoofa.github.io"
@@ -29,7 +29,7 @@ HEAD = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name
 <title>{{title}}</title><meta name="description" content="{{desc}}">
 <meta property="og:title" content="{{title}}"><meta property="og:description" content="{{desc}}"><meta property="og:image" content="{BASE}/assets/og.png"><meta property="og:type" content="website">
 <meta name="theme-color" content="#F6EEE3"><link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<meta name="claude:search" content="Coming-soon page for Masfoofa (مصفوفة), a structural bioinformatics and omics education project. Warm cream page with a logo of a sun glowing through a matrix of dots inside square brackets, a hand-drawn Kufic wordmark, a newsletter sign-up and three upcoming projects. A launch page.">
+<meta name="claude:search" content="Home page of Masfoofa (مصفوفة), a project spreading structural bioinformatics and omics knowledge and raising bioinformatics research in Iraq. Warm cream page with a logo of a sun glowing through a matrix of dots inside square brackets, a hand-drawn Kufic wordmark, links to the weekly newsletter, the free training path and student projects, and a newsletter sign-up.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600&family=Noto+Naskh+Arabic:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css"><script>document.documentElement.classList.add("js")</script></head><body>
@@ -41,11 +41,11 @@ FOOT = """<footer class="foot"><span lang="ar">مصفوفة</span> · Masfoofa<s
 <script>(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.35});document.querySelectorAll(".doodle").forEach(function(d){io.observe(d)})})()</script></body></html>"""
 
 INDEX = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Masfoofa · مصفوفة — Life, written in matrices",
-                    desc="Masfoofa (مصفوفة): structural bioinformatics and omics, explained clearly, with code you can rerun. A free newsletter and training path, coming soon.") + f"""
+                    desc="Masfoofa (مصفوفة): structural bioinformatics and omics, explained clearly, with code you can rerun. A weekly newsletter, a free training path and open student projects, from Iraq.") + f"""
 <main>
 <section class="hero">
   <div class="words">
-    <p class="kicker">Coming soon <span lang="ar">· قريباً</span></p>
+    <p class="kicker">Bioinformatics, from Iraq <span lang="ar">· المعلوماتية الحيوية، من العراق</span></p>
     <h1>Life, written in <em>matrices.</em></h1>
     <p class="ar" lang="ar" dir="rtl">الحياة، مكتوبة في مصفوفات.</p>
   </div>
@@ -54,16 +54,16 @@ INDEX = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Masfoofa · مصفو�
 
 <section class="why">
   <div class="why-art">{matrix()}{cell()}</div>
-  <p class="big">Every protein structure is a matrix. So is every gene-expression table. <span>We teach how to read them, with code you can rerun.</span></p>
-  <p class="ar" lang="ar" dir="rtl">كل بنية بروتين مصفوفة، وكل جدول تعبير جيني مصفوفة. نعلّم كيف تُقرأ، بكود يمكنك إعادة تشغيله.</p>
+  <p class="big">Every protein structure is a matrix. So is every gene-expression table. <span>We teach how to read them, with code you can rerun, so more people in Iraq can do real research with real data.</span></p>
+  <p class="ar" lang="ar" dir="rtl">كل بنية بروتين مصفوفة، وكل جدول تعبير جيني مصفوفة. نعلّم كيف تُقرأ، بكود يمكنك إعادة تشغيله، حتى يقوم في العراق بحثٌ حقيقي على بيانات حقيقية.</p>
 </section>
 
 <section class="list" aria-labelledby="next">
-  <h2 id="next">What is coming {arrow()}</h2>
+  <h2 id="next">What we do {arrow()}</h2>
   <ol>
     <li><span class="n">01</span>{protein()}<div><h3>The newsletter</h3><p>Every week: what moved in the field, what we built, and one idea explained properly, with the code to rerun it.</p></div><a href="issues/01/">Read Issue 01 →</a></li>
     <li><span class="n">02</span>{laptop()}<div><h3>A free training path</h3><p>Seven stages, from Linux, Python and R to omics, structural bioinformatics and a capstone on real data, with automatic checking at every step. Lessons in Arabic.</p></div><a href="training/">See the path →</a></li>
-    <li><span class="n">03</span>{dna()}<div><h3>Open science</h3><p>Small projects done in public, published with their code and data, often with students as authors.</p></div><span class="soon">Soon</span></li>
+    <li><span class="n">03</span>{dna()}<div><h3>Open science</h3><p>Small projects done in public, published with their code and data, often with students as authors.</p></div><a href="students/">Student work →</a></li>
   </ol>
 </section>
 
@@ -81,6 +81,9 @@ E404 = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Page not found · Masf
 
 open("index.html", "w").write(INDEX)
 open("404.html", "w").write(E404)
-open("sitemap.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}/</loc></url><url><loc>{BASE}/training/</loc></url><url><loc>{BASE}/training/try/</loc></url><url><loc>{BASE}/issues/01/</loc></url></urlset>\n')
+open("sitemap.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}/</loc></url><url><loc>{BASE}/training/</loc></url><url><loc>{BASE}/training/try/</loc></url><url><loc>{BASE}/issues/01/</loc></url><url><loc>{BASE}/issues/</loc></url><url><loc>{BASE}/glossary/</loc></url><url><loc>{BASE}/protein/</loc></url><url><loc>{BASE}/students/</loc></url></urlset>\n')
 open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 print("built")
+
+from shell import retrofit
+retrofit("index.html", "", None, ("#subscribe", "Get the newsletter"))

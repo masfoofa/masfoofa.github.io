@@ -237,3 +237,6 @@ open(f"{OUT}/index.html", "w").write(PAGE)
 for f in ["lamp2-paired-shift.png", "lamp2-isoforms-diagram.png"]:
     shutil.copy(f"/home/claude/out/{f}", f"{OUT}/{f}")
 print("built issue 01")
+
+from shell import retrofit
+retrofit("issues/01/index.html", "../../", "issues/")

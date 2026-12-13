@@ -1,0 +1,13 @@
+.status{background:var(--paper);border-radius:14px;padding:14px 18px;color:var(--ink2);font-size:15px}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.pcard.ghost{background:transparent;border:2px dashed rgba(226,96,59,.45)}
+.pcard .doodle{width:96px;display:block;margin-bottom:6px}
+.pcard .kind{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ter)}
+.pcard h2{margin:6px 0 8px;font-size:22px;letter-spacing:-.01em}
+.pcard h3{margin:0 0 8px;font:600 18px "Noto Kufi Arabic",var(--ar)}
+.pcard p{margin:0 0 8px;font-size:15.5px;color:var(--ink2);line-height:1.6}
+.bar3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.bar3 h3{margin:0 0 6px;font-size:18px}.bar3 [lang=ar] h3{font-family:"Noto Kufi Arabic",var(--ar)}
+.bar3 p{margin:0;font-size:15.5px;line-height:1.7;color:var(--ink2)}.bar3 [lang=ar] p{font-size:17px}
+@media (max-width:820px){.pgrid,.bar3{grid-template-columns:minmax(0,1fr)}}

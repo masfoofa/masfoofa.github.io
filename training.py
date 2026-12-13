@@ -145,3 +145,6 @@ document.querySelectorAll('.doodle').forEach(function(d){{io.observe(d)}});}})()
 os.makedirs(OUT, exist_ok=True)
 open(f"{OUT}/index.html","w").write(PAGE)
 print("built training")
+
+from shell import retrofit
+retrofit("training/index.html", "../", "training/", ("https://github.com/masfoofa/training", "Start on GitHub"))

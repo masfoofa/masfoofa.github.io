@@ -1,0 +1,18 @@
+.pform{display:flex;gap:10px;margin:8px 0 12px}
+#uid{flex:1;min-width:0;border:1.5px solid var(--ink);border-radius:999px;padding:14px 20px;font:500 17px "Geist Mono",ui-monospace,monospace;background:#fff;color:var(--ink);text-transform:uppercase}
+.chips .chip span{font-family:"Geist Mono",ui-monospace,monospace;font-size:12px}
+.viewer{position:relative;margin-top:16px;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#FBF6EF}
+#v{width:100%;height:min(62vh,560px);position:relative}
+.msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:var(--ink2);font-size:16px;pointer-events:none}
+.msg[hidden]{display:none}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:20px;align-items:center;margin-top:16px}
+.info h2{margin:0 0 4px;font-size:22px}.info p{margin:0;color:var(--ink2);font-size:15px}
+.bands{display:flex;height:14px;border-radius:999px;overflow:hidden}
+#strip{display:block;width:100%;height:46px;margin-top:12px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:12px;font-size:14px;color:var(--ink2)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+.explain{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:36px}
+.explain h2{font-size:24px;margin:0 0 10px}.explain [lang=ar] h2{font-family:"Noto Kufi Arabic",var(--ar)}
+.explain p{font-size:16px;line-height:1.7;margin:0 0 10px}.explain [lang=ar] p{font-size:18px;line-height:1.9}
+.credit{font-size:13px;color:var(--ink2);margin-top:28px}
+@media (max-width:760px){.info,.explain{grid-template-columns:minmax(0,1fr)}#v{height:52vh}}

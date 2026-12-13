@@ -197,3 +197,6 @@ document.querySelectorAll(".doodle").forEach(d=>io.observe(d));
 </script></body></html>"""
 open("training/try/index.html","w").write(PAGE)
 print("built try")
+
+from shell import retrofit
+retrofit("training/try/index.html", "../../", "training/", ("../", "The training path"))
