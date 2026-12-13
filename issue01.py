@@ -216,9 +216,8 @@ PAGE = f"""<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <li>Earlier LAMP2A work: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7974415">Xuan et al. 2021</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11078844">Shi et al. 2024</a>, <a href="https://pesquisa.bvsalud.org/nicaragua/resource/es/mdl-38108078">PMID 38108078</a></li>
 </ul></section>
 <section class="signup" id="subscribe" dir="ltr"><div>{arrow()}<h2>Get Issue 02 in your inbox.</h2><p>Free. Every week. Unsubscribe any time.</p></div>
-<form action="{SUB}/api/v1/free?nojs=true" method="post" target="_blank"><label for="email">Email</label>
-<div class="row"><input id="email" type="email" name="email" placeholder="you@example.com" required autocomplete="email"><button type="submit">Subscribe</button></div>
-<p class="alt">Or subscribe directly on <a href="{SUB}/subscribe" target="_blank" rel="noopener">Substack</a>.</p></form></section>
+<div class="embed"><iframe src="{SUB}/embed" title="Subscribe to Masfoofa" loading="lazy" frameborder="0" scrolling="no"></iframe>
+<p class="alt">Trouble with the box? Subscribe on <a href="{SUB}/subscribe" target="_blank" rel="noopener">Substack</a>.</p></div></section>
 </main>
 <footer class="foot" dir="ltr"><span lang="ar">مصفوفة</span> · Masfoofa<span class="sep"></span>For research and education only. Not medical advice.<span class="sep"></span>Code MIT · Content CC BY 4.0</footer>
 <script>(function(){{

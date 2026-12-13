@@ -75,3 +75,4 @@ li{grid-template-columns:48px minmax(0,1fr)}li a,li .soon{grid-column:2}.latin{d
 @keyframes drift{33%{transform:translate(3px,-3px) rotate(2deg)}66%{transform:translate(-3px,2px) rotate(-2deg)}}
 .doodle.in .bob{animation:none}
 @media (prefers-reduced-motion:reduce){.js .doodle path{stroke-dasharray:none;stroke-dashoffset:0;animation:none!important}.doodle,.doodle *{animation:none!important}}
+.embed iframe{display:block;width:100%;height:320px;border:0;border-radius:18px;background:#fff}.embed .alt{margin-top:12px;font-size:14px}

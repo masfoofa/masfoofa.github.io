@@ -69,11 +69,8 @@ INDEX = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Masfoofa · مصفو�
 
 <section class="signup" id="subscribe">
   <div>{kidsun()}<h2>First light, in your inbox.</h2><p>Free. Every week. No spam, unsubscribe any time.</p></div>
-  <form action="{SUB}/api/v1/free?nojs=true" method="post" target="_blank">
-    <label for="email">Email</label>
-    <div class="row"><input id="email" type="email" name="email" placeholder="you@example.com" required autocomplete="email"><button type="submit">Subscribe</button></div>
-    <p class="alt">Or subscribe directly on <a href="{SUB}/subscribe" target="_blank" rel="noopener">Substack</a>.</p>
-  </form>
+  <div class="embed"><iframe src="{SUB}/embed" title="Subscribe to Masfoofa" loading="lazy" frameborder="0" scrolling="no"></iframe>
+<p class="alt">Trouble with the box? Subscribe on <a href="{SUB}/subscribe" target="_blank" rel="noopener">Substack</a>.</p></div>
 </section>
 </main>
 """ + FOOT
