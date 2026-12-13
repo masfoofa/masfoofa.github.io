@@ -40,14 +40,14 @@ HEAD = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name
 FOOT = """<footer class="foot"><span lang="ar">مصفوفة</span> · Masfoofa<span class="sep"></span>For research and education only. Not medical advice.<span class="sep"></span>Code MIT · Content CC BY 4.0</footer>
 <script>(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.35});document.querySelectorAll(".doodle").forEach(function(d){io.observe(d)})})()</script></body></html>"""
 
-INDEX = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Masfoofa · مصفوفة — structural bioinformatics and omics, explained clearly",
+INDEX = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Masfoofa · مصفوفة — Life, written in matrices",
                     desc="Masfoofa (مصفوفة): structural bioinformatics and omics, explained clearly, with code you can rerun. A free newsletter and training path, coming soon.") + f"""
 <main>
 <section class="hero">
   <div class="words">
     <p class="kicker">Coming soon <span lang="ar">· قريباً</span></p>
-    <h1>Structural bioinformatics and omics, <em>explained clearly.</em></h1>
-    <p class="ar" lang="ar" dir="rtl">المعلوماتية الحيوية البنيوية والأوميكس، بشرح واضح.</p>
+    <h1>Life, written in <em>matrices.</em></h1>
+    <p class="ar" lang="ar" dir="rtl">الحياة، مكتوبة في مصفوفات.</p>
   </div>
   {sun("sun hero-sun")}
 </section>
