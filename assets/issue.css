@@ -1,0 +1,64 @@
+/* Masfoofa newsletter issue pages */
+.issue{max-width:none}
+.issue-hero{padding:clamp(24px,4vw,48px) var(--pad) 8px;max-width:1080px;margin:0 auto}
+.issue-hero .meta{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ter)}
+.hero-row{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:24px;align-items:center;margin-top:18px}
+.issue-hero h1{font-size:clamp(38px,6vw,76px);line-height:1.1;letter-spacing:-.03em;max-width:16ch;margin:0}
+.issue-hero h1[lang=ar]{font-family:"Noto Kufi Arabic",var(--ar);font-weight:600;letter-spacing:0;line-height:1.45}
+.issue-hero .doodle{width:200px}
+.switch{display:inline-flex;margin-top:24px;border:1.5px solid var(--ink);border-radius:999px;padding:4px;gap:4px}
+.switch button{border:0;background:transparent;color:var(--ink);border-radius:999px;padding:8px 18px;font:500 15px var(--en);cursor:pointer}
+.switch button[aria-selected=true]{background:var(--ink);color:var(--cream)}
+.switch button:first-child{font-family:var(--ar);font-size:16px}
+.js article.body:not(.active){display:none}
+article.body{max-width:720px;margin:0 auto;padding:24px var(--pad) 40px;font-size:19px;line-height:1.75}
+article.body[lang=ar]{font-family:var(--ar);font-size:21px;line-height:2}
+article.body p,article.body ul{margin:0 0 1.1em}
+article.body .lead{font-size:1.25em;line-height:1.6;color:var(--ink)}
+article.body section{margin-top:64px}
+article.body h2{font-size:clamp(28px,3.4vw,38px);line-height:1.2;letter-spacing:-.02em;margin:0;font-weight:600}
+article.body[lang=ar] h2,article.body[lang=ar] h3{font-family:"Noto Kufi Arabic",var(--ar);letter-spacing:0;line-height:1.6}
+article.body h2.plain{margin-bottom:20px}
+article.body h3{font-size:21px;margin:0 0 8px;font-weight:600}
+article.body h3 small{font-size:13px;font-weight:500;color:var(--ter);margin-inline-start:8px;letter-spacing:.06em}
+.sec-head{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;align-items:center;margin-bottom:24px}
+.sec-head .doodle{width:120px}
+.sec-kicker{display:block;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ter);margin-bottom:4px}
+article.body[lang=ar] .sec-kicker{font-size:15px;letter-spacing:0}
+article.body ul{padding-inline-start:1.2em}
+article.body li{margin-bottom:.5em}
+article.body a{color:var(--bur);text-decoration-color:rgba(158,59,44,.4)}
+.stat{background:var(--paper);border-radius:10px;padding:14px 18px;font-size:.92em}
+figure{margin:28px 0}
+figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
+figure.wide{margin-inline:calc(-1 * min(120px,8vw))}
+figcaption{font-size:.8em;color:var(--ink2);margin-top:10px;line-height:1.6}
+.expert{background:var(--ink);color:var(--cream);border-radius:14px;padding:26px 28px;margin:32px 0;font-size:.92em}
+.expert .tag{display:inline-block;background:var(--saf);color:var(--ink);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600;margin-bottom:10px}
+.expert h3{color:var(--cream)}
+.expert a{color:var(--saf)}
+.ref{font-size:.95em}
+.ref a{font-weight:600}
+.ref span{color:var(--ink2)}
+.verdict{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0}
+.verdict>div{border-radius:12px;padding:20px 22px;font-size:.88em}
+.verdict .yes{background:#EAF0DF}
+.verdict .no{background:#F8E1D6}
+.verdict h3{font-size:18px}
+.news{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;border-top:1px solid var(--line);padding-top:22px;margin-top:22px}
+.news .n{font-size:14px;font-weight:600;color:var(--ter);letter-spacing:.1em;padding-top:6px}
+.take{border-inline-start:3px solid var(--saf);padding-inline-start:14px;color:var(--ink)}
+pre{background:var(--ink);color:#F6EEE3;border-radius:12px;padding:18px 20px;overflow-x:auto;font:14px/1.7 "Geist Mono",ui-monospace,monospace;direction:ltr;text-align:left}
+table{width:100%;border-collapse:collapse;font-size:.85em}
+th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;border-bottom:1.5px solid var(--ink)}
+.closing{background:var(--paper);border-radius:14px;padding:26px 28px}
+.sources{max-width:720px;margin:0 auto;padding:16px var(--pad) 48px;font-size:14px;color:var(--ink2)}
+.sources h2{font-size:18px;margin:0 0 10px}
+.sources li{margin-bottom:6px}
+.sources a{color:var(--bur)}
+@media (max-width:760px){.hero-row{grid-template-columns:minmax(0,1fr)}.issue-hero .doodle{width:120px}
+.verdict{grid-template-columns:minmax(0,1fr)}figure.wide{margin-inline:0}.sec-head{grid-template-columns:84px minmax(0,1fr)}.sec-head .doodle{width:84px}
+article.body{font-size:18px}article.body[lang=ar]{font-size:19px}}
+article.body li,.sources li{display:list-item;padding:0;border:0;grid-template-columns:none}
+.verdict ul{padding-inline-start:1.1em;margin:0}

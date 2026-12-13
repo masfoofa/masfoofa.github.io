@@ -61,7 +61,7 @@ INDEX = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Masfoofa · مصفو�
 <section class="list" aria-labelledby="next">
   <h2 id="next">What is coming {arrow()}</h2>
   <ol>
-    <li><span class="n">01</span>{protein()}<div><h3>The newsletter</h3><p>Every week: what moved in the field, what we built, and one idea explained properly, with the code to rerun it.</p></div><a href="{SUB}" target="_blank" rel="noopener">Read on Substack ↗</a></li>
+    <li><span class="n">01</span>{protein()}<div><h3>The newsletter</h3><p>Every week: what moved in the field, what we built, and one idea explained properly, with the code to rerun it.</p></div><a href="issues/01/">Read Issue 01 →</a></li>
     <li><span class="n">02</span>{laptop()}<div><h3>A free training path</h3><p>Linux, Python and R, then omics and structural bioinformatics, with automatic checking at every step.</p></div><span class="soon">Opening soon</span></li>
     <li><span class="n">03</span>{dna()}<div><h3>Open science</h3><p>Small projects done in public, published with their code and data, often with students as authors.</p></div><span class="soon">Soon</span></li>
   </ol>
