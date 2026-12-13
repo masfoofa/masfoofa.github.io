@@ -116,7 +116,7 @@ PAGE = f"""<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
   <div class="meta" dir="ltr"><span>Training path · مسار التدريب</span><span>Free · مجاني</span></div>
   <div class="hero-row">
     <div><h1 lang="ar" class="t-ar">تعلّم المعلوماتية الحيوية بيديك</h1><h1 lang="en" dir="ltr" class="t-en">Learn bioinformatics with your own hands.</h1>
-    <p class="cta"><a class="btn" href="{T}/stage0/0.1-linux.md"><span class="t-ar">ابدأ من الدرس 0.1</span><span class="t-en">Start at lesson 0.1</span></a></p></div>
+    <p class="cta"><a class="btn" href="{T}/stage0/0.1-linux.md"><span class="t-ar">ابدأ من الدرس 0.1</span><span class="t-en">Start at lesson 0.1</span></a> <a class="btn ghost" href="try/"><span class="t-ar">جرّب الكود في المتصفح</span><span class="t-en">Try the code in your browser</span></a></p></div>
     {laptop()}
   </div>
   <div class="switch" role="tablist" aria-label="Language" dir="ltr">
