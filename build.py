@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Builds the Masfoofa coming-soon site. Run: python3 build.py"""
 import math
+from doodles import FILTERS, dna, protein, matrix, laptop, cell, kidsun, arrow
 BASE = "https://masfoofa.github.io"
 SUB = "https://masfoofa.substack.com"
 SAF, TER, BUR, INK = "#F2A93B", "#E2603B", "#9E3B2C", "#1E1A17"
@@ -31,13 +32,15 @@ HEAD = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name
 <meta name="claude:search" content="Coming-soon page for Masfoofa (مصفوفة), a structural bioinformatics and omics education project. Warm cream page with a logo of a sun glowing through a matrix of dots inside square brackets, a hand-drawn Kufic wordmark, a newsletter sign-up and three upcoming projects. A launch page.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400;600&family=Noto+Naskh+Arabic:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css"></head><body>
+<link rel="stylesheet" href="assets/style.css"><script>document.documentElement.classList.add("js")</script></head><body>
+@@FILTERS@@
 <header class="top"><a class="brand" href="./" aria-label="Masfoofa home"><img src="assets/wordmark.svg" alt="مصفوفة" width="150" height="40"><span class="latin">Masfoofa</span></a>
 <a class="pill" href="#subscribe">Get the newsletter</a></header>
 """
-FOOT = """<footer class="foot"><span lang="ar">مصفوفة</span> · Masfoofa<span class="sep"></span>For research and education only. Not medical advice.<span class="sep"></span>Code MIT · Content CC BY 4.0</footer></body></html>"""
+FOOT = """<footer class="foot"><span lang="ar">مصفوفة</span> · Masfoofa<span class="sep"></span>For research and education only. Not medical advice.<span class="sep"></span>Code MIT · Content CC BY 4.0</footer>
+<script>(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.35});document.querySelectorAll(".doodle").forEach(function(d){io.observe(d)})})()</script></body></html>"""
 
-INDEX = HEAD.format(title="Masfoofa · مصفوفة — structural bioinformatics and omics, explained clearly",
+INDEX = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Masfoofa · مصفوفة — structural bioinformatics and omics, explained clearly",
                     desc="Masfoofa (مصفوفة): structural bioinformatics and omics, explained clearly, with code you can rerun. A free newsletter and training path, coming soon.") + f"""
 <main>
 <section class="hero">
@@ -50,21 +53,22 @@ INDEX = HEAD.format(title="Masfoofa · مصفوفة — structural bioinformatic
 </section>
 
 <section class="why">
+  <div class="why-art">{matrix()}{cell()}</div>
   <p class="big">Every protein structure is a matrix. So is every gene-expression table. <span>We teach how to read them, with code you can rerun.</span></p>
   <p class="ar" lang="ar" dir="rtl">كل بنية بروتين مصفوفة، وكل جدول تعبير جيني مصفوفة. نعلّم كيف تُقرأ، بكود يمكنك إعادة تشغيله.</p>
 </section>
 
 <section class="list" aria-labelledby="next">
-  <h2 id="next">What is coming</h2>
+  <h2 id="next">What is coming {arrow()}</h2>
   <ol>
-    <li><span class="n">01</span><div><h3>The newsletter</h3><p>Every week: what moved in the field, what we built, and one idea explained properly, with the code to rerun it.</p></div><a href="{SUB}" target="_blank" rel="noopener">Read on Substack ↗</a></li>
-    <li><span class="n">02</span><div><h3>A free training path</h3><p>Linux, Python and R, then omics and structural bioinformatics, with automatic checking at every step.</p></div><span class="soon">Opening soon</span></li>
-    <li><span class="n">03</span><div><h3>Open science</h3><p>Small projects done in public, published with their code and data, often with students as authors.</p></div><span class="soon">Soon</span></li>
+    <li><span class="n">01</span>{protein()}<div><h3>The newsletter</h3><p>Every week: what moved in the field, what we built, and one idea explained properly, with the code to rerun it.</p></div><a href="{SUB}" target="_blank" rel="noopener">Read on Substack ↗</a></li>
+    <li><span class="n">02</span>{laptop()}<div><h3>A free training path</h3><p>Linux, Python and R, then omics and structural bioinformatics, with automatic checking at every step.</p></div><span class="soon">Opening soon</span></li>
+    <li><span class="n">03</span>{dna()}<div><h3>Open science</h3><p>Small projects done in public, published with their code and data, often with students as authors.</p></div><span class="soon">Soon</span></li>
   </ol>
 </section>
 
 <section class="signup" id="subscribe">
-  <div><h2>First light, in your inbox.</h2><p>Free. Every week. No spam, unsubscribe any time.</p></div>
+  <div>{kidsun()}<h2>First light, in your inbox.</h2><p>Free. Every week. No spam, unsubscribe any time.</p></div>
   <form action="{SUB}/api/v1/free?nojs=true" method="post" target="_blank">
     <label for="email">Email</label>
     <div class="row"><input id="email" type="email" name="email" placeholder="you@example.com" required autocomplete="email"><button type="submit">Subscribe</button></div>
@@ -74,7 +78,7 @@ INDEX = HEAD.format(title="Masfoofa · مصفوفة — structural bioinformatic
 </main>
 """ + FOOT
 
-E404 = HEAD.format(title="Page not found · Masfoofa", desc="This page does not exist.") + f"""
+E404 = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Page not found · Masfoofa", desc="This page does not exist.") + f"""
 <main><section class="hero"><div class="words"><p class="kicker">404</p><h1>This page is still in the dark.</h1><p><a href="./">Back to the light →</a></p></div>{sun("sun hero-sun")}</section></main>
 """ + FOOT
 
