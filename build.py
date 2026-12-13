@@ -62,7 +62,7 @@ INDEX = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Masfoofa · مصفو�
   <h2 id="next">What is coming {arrow()}</h2>
   <ol>
     <li><span class="n">01</span>{protein()}<div><h3>The newsletter</h3><p>Every week: what moved in the field, what we built, and one idea explained properly, with the code to rerun it.</p></div><a href="issues/01/">Read Issue 01 →</a></li>
-    <li><span class="n">02</span>{laptop()}<div><h3>A free training path</h3><p>Linux, Python and R, then omics and structural bioinformatics, with automatic checking at every step.</p></div><span class="soon">Opening soon</span></li>
+    <li><span class="n">02</span>{laptop()}<div><h3>A free training path</h3><p>Seven stages, from Linux, Python and R to omics, structural bioinformatics and a capstone on real data, with automatic checking at every step. Lessons in Arabic.</p></div><a href="training/">See the path →</a></li>
     <li><span class="n">03</span>{dna()}<div><h3>Open science</h3><p>Small projects done in public, published with their code and data, often with students as authors.</p></div><span class="soon">Soon</span></li>
   </ol>
 </section>
@@ -81,6 +81,6 @@ E404 = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Page not found · Masf
 
 open("index.html", "w").write(INDEX)
 open("404.html", "w").write(E404)
-open("sitemap.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}/</loc></url></urlset>\n')
+open("sitemap.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}/</loc></url><url><loc>{BASE}/training/</loc></url><url><loc>{BASE}/issues/01/</loc></url></urlset>\n')
 open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 print("built")
