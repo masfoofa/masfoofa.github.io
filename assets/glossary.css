@@ -18,3 +18,4 @@
 .term p{margin:0 0 6px;font-size:15.5px;line-height:1.6}
 .term p[lang=ar]{font-size:17px;line-height:1.8;color:var(--ink2)}
 @media (max-width:760px){.terms{grid-template-columns:minmax(0,1fr)}}
+.gstd{margin-top:36px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 24px}.gstd h2{margin:0 0 10px;font-size:22px}.gstd h2 span{font-family:var(--ar);color:var(--ink2);font-weight:500}.gstd p{margin:0 0 8px;font-size:15.5px;line-height:1.65}.gstd p[lang=ar]{font-size:17px}

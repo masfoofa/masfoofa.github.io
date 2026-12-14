@@ -51,5 +51,5 @@ body = f'''<main class="prot"><div class="pagehead"><div><p class="kicker">Prote
 open("protein/index.html","w").write(page("protein/","Protein explainer · Masfoofa",
  "Load any protein and read it in plain words, in Arabic and English: which parts to trust, where it folds, and what a mutation would touch.",
  "Masfoofa protein explainer: interactive AlphaFold 3D viewer with colour modes (confidence, secondary structure, burial, UniProt domains and sites, AlphaMissense, N-to-C), an automatic plain-language reading of the protein, a mutation-in-context explainer, a six-step guided tour on how to read a structure, and a list of what a structure cannot tell you. Arabic and English switch.",
- body,"../","protein/",css=("glossary.css","protein.css"),scripts=f'<script src="{DMOL}"></script><script src="../assets/protein.js"></script>'))
+ body,"../","tools/",css=("glossary.css","protein.css"),scripts=f'<script src="{DMOL}"></script><script src="../assets/protein.js"></script>'))
 print("built protein explainer")

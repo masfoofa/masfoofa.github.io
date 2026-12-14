@@ -1,0 +1,392 @@
+{
+ "name": "Masfoofa Arabic-English glossary of computational biology",
+ "version": "1.0 (December 2026)",
+ "license": "CC BY 4.0",
+ "url": "https://masfoofa.github.io/glossary/",
+ "terms": [
+  {
+   "english": "alignment",
+   "arabic": "المحاذاة",
+   "topic": "Omics",
+   "meaning_en": "Placing each read at the spot in the genome it most likely came from.",
+   "meaning_ar": "وضع كل قراءة في المكان من الجينوم الذي جاءت منه على الأرجح.",
+   "first_issue": ""
+  },
+  {
+   "english": "AlphaFold",
+   "arabic": "AlphaFold",
+   "topic": "Structure",
+   "meaning_en": "An AI model that predicts a protein's 3D structure from its sequence.",
+   "meaning_ar": "نموذج ذكاء اصطناعي يتنبأ ببنية البروتين ثلاثية الأبعاد من تسلسله.",
+   "first_issue": ""
+  },
+  {
+   "english": "AlphaMissense",
+   "arabic": "AlphaMissense",
+   "topic": "Structure",
+   "meaning_en": "An AI model that predicts how damaging each possible single amino-acid change is.",
+   "meaning_ar": "نموذج ذكاء اصطناعي يتنبأ بمدى ضرر كل تغيير ممكن لحمض أميني واحد.",
+   "first_issue": ""
+  },
+  {
+   "english": "alternative splicing",
+   "arabic": "التضفير البديل",
+   "topic": "Omics",
+   "meaning_en": "The cell's choice of which exons stay in the final RNA.",
+   "meaning_ar": "اختيار الخلية أي الإكسونات تبقى في الـ RNA النهائي.",
+   "first_issue": "01"
+  },
+  {
+   "english": "barostat",
+   "arabic": "منظم الضغط",
+   "topic": "Simulation",
+   "meaning_en": "The algorithm that keeps a simulation at the chosen pressure by adjusting the box size.",
+   "meaning_ar": "الخوارزمية التي تُبقي المحاكاة عند الضغط المختار بتعديل حجم الصندوق.",
+   "first_issue": ""
+  },
+  {
+   "english": "convergence",
+   "arabic": "التقارب",
+   "topic": "Statistics",
+   "meaning_en": "When a measured quantity has stopped drifting and longer sampling no longer changes the answer.",
+   "meaning_ar": "حين تتوقف الكمية المقيسة عن الانجراف ولا يعود طول أخذ العينات يغيّر النتيجة.",
+   "first_issue": ""
+  },
+  {
+   "english": "differential expression",
+   "arabic": "التعبير التفاضلي",
+   "topic": "Statistics",
+   "meaning_en": "Testing which genes change their expression between conditions.",
+   "meaning_ar": "اختبار أي الجينات يتغيّر تعبيرها بين حالتين.",
+   "first_issue": ""
+  },
+  {
+   "english": "disordered region",
+   "arabic": "منطقة غير منتظمة",
+   "topic": "Structure",
+   "meaning_en": "A stretch of protein with no fixed shape in the cell.",
+   "meaning_ar": "امتداد من البروتين بلا شكل ثابت في الخلية.",
+   "first_issue": ""
+  },
+  {
+   "english": "docking",
+   "arabic": "الالتحام الجزيئي",
+   "topic": "Structure",
+   "meaning_en": "Predicting how and how strongly a small molecule fits into a protein pocket.",
+   "meaning_ar": "التنبؤ بكيف وبأي قوة يستقر جزيء صغير في جيب البروتين.",
+   "first_issue": ""
+  },
+  {
+   "english": "domain",
+   "arabic": "نطاق",
+   "topic": "Structure",
+   "meaning_en": "A part of a protein that folds on its own and often has its own job.",
+   "meaning_ar": "جزء من البروتين ينطوي وحده وغالباً له وظيفة خاصة.",
+   "first_issue": ""
+  },
+  {
+   "english": "energy minimisation",
+   "arabic": "تصغير الطاقة",
+   "topic": "Simulation",
+   "meaning_en": "Moving atoms slightly to remove clashes before a simulation starts.",
+   "meaning_ar": "تحريك الذرات قليلاً لإزالة التصادمات قبل بدء المحاكاة.",
+   "first_issue": ""
+  },
+  {
+   "english": "equilibration",
+   "arabic": "الاستقرار (الموازنة)",
+   "topic": "Simulation",
+   "meaning_en": "The first part of a simulation, while the system settles from its starting state. It is left out of the analysis.",
+   "meaning_ar": "الجزء الأول من المحاكاة، بينما يستقر النظام من حالته الأولية. يُستبعد من التحليل.",
+   "first_issue": ""
+  },
+  {
+   "english": "exon",
+   "arabic": "إكسون",
+   "topic": "Omics",
+   "meaning_en": "A stretch of a gene that is kept in the mature RNA.",
+   "meaning_ar": "جزء من الجين يبقى في الـ RNA الناضج.",
+   "first_issue": ""
+  },
+  {
+   "english": "false discovery rate (FDR)",
+   "arabic": "معدل الاكتشاف الخاطئ",
+   "topic": "Statistics",
+   "meaning_en": "The share of your 'significant' results you expect to be false, when testing thousands of genes at once.",
+   "meaning_ar": "النسبة المتوقعة من نتائجك «الدالة» التي ستكون خاطئة، عندما تختبر آلاف الجينات معاً.",
+   "first_issue": ""
+  },
+  {
+   "english": "FASTA",
+   "arabic": "FASTA",
+   "topic": "Computing",
+   "meaning_en": "A text file of sequences, each starting with a line that begins with >.",
+   "meaning_ar": "ملف نصي للتسلسلات، يبدأ كل تسلسل بسطر يبدأ بالعلامة >.",
+   "first_issue": ""
+  },
+  {
+   "english": "FASTQ",
+   "arabic": "FASTQ",
+   "topic": "Computing",
+   "meaning_en": "A text file of reads, each with its sequence and a quality score for every base.",
+   "meaning_ar": "ملف نصي للقراءات، لكل قراءة تسلسلها ودرجة جودة لكل قاعدة.",
+   "first_issue": ""
+  },
+  {
+   "english": "force field",
+   "arabic": "حقل القوة",
+   "topic": "Simulation",
+   "meaning_en": "The set of equations and numbers that say how atoms push and pull on each other in a simulation.",
+   "meaning_ar": "مجموعة المعادلات والأرقام التي تحدد كيف تتجاذب الذرات وتتنافر في المحاكاة.",
+   "first_issue": ""
+  },
+  {
+   "english": "heatmap",
+   "arabic": "خريطة حرارية",
+   "topic": "Statistics",
+   "meaning_en": "A matrix drawn as coloured squares, so patterns across genes and samples show at a glance.",
+   "meaning_ar": "مصفوفة مرسومة كمربعات ملوّنة، فتظهر الأنماط بين الجينات والعينات بنظرة واحدة.",
+   "first_issue": ""
+  },
+  {
+   "english": "intron",
+   "arabic": "إنترون",
+   "topic": "Omics",
+   "meaning_en": "A stretch of a gene that is cut out of the RNA before it is used.",
+   "meaning_ar": "جزء من الجين يُقصّ من الـ RNA قبل استخدامه.",
+   "first_issue": ""
+  },
+  {
+   "english": "isoform",
+   "arabic": "نسخة الجين",
+   "topic": "Omics",
+   "meaning_en": "One of the forms a single gene can produce.",
+   "meaning_ar": "واحدة من الصيغ التي يمكن أن يصنعها الجين نفسه.",
+   "first_issue": "01"
+  },
+  {
+   "english": "junction read",
+   "arabic": "قراءة الوصلة",
+   "topic": "Omics",
+   "meaning_en": "A sequencing read that jumps from one exon to another, revealing which splicing choice was made.",
+   "meaning_ar": "قراءة تسلسل تقفز من إكسون إلى آخر، فتكشف أي اختيار في التضفير حدث.",
+   "first_issue": "01"
+  },
+  {
+   "english": "long-read sequencing",
+   "arabic": "القراءات الطويلة",
+   "topic": "Omics",
+   "meaning_en": "Sequencing that reads a whole RNA or DNA molecule from start to end.",
+   "meaning_ar": "تسلسل يقرأ جزيء RNA أو DNA كاملاً من بدايته إلى نهايته.",
+   "first_issue": "01"
+  },
+  {
+   "english": "matrix",
+   "arabic": "مصفوفة",
+   "topic": "Computing",
+   "meaning_en": "A table of numbers in rows and columns. A gene-expression table and a protein's coordinates are both matrices.",
+   "meaning_ar": "جدول من الأرقام في صفوف وأعمدة. جدول التعبير الجيني وإحداثيات البروتين كلاهما مصفوفة.",
+   "first_issue": ""
+  },
+  {
+   "english": "missense variant",
+   "arabic": "متغير خاطئ المعنى",
+   "topic": "Omics",
+   "meaning_en": "A DNA change that swaps one amino acid for another.",
+   "meaning_ar": "تغيير في الـ DNA يستبدل حمضاً أمينياً بآخر.",
+   "first_issue": ""
+  },
+  {
+   "english": "molecular dynamics (MD)",
+   "arabic": "الديناميكا الجزيئية",
+   "topic": "Simulation",
+   "meaning_en": "Simulating how every atom of a molecule moves over time, step by tiny step.",
+   "meaning_ar": "محاكاة حركة كل ذرة في الجزيء عبر الزمن، خطوة صغيرة بعد خطوة.",
+   "first_issue": ""
+  },
+  {
+   "english": "normalisation",
+   "arabic": "التطبيع",
+   "topic": "Statistics",
+   "meaning_en": "Adjusting counts so samples sequenced to different depths can be compared fairly.",
+   "meaning_ar": "تعديل الأعداد حتى نقارن بعدل بين عينات سُلسلت بأعماق مختلفة.",
+   "first_issue": ""
+  },
+  {
+   "english": "p-value",
+   "arabic": "القيمة الاحتمالية",
+   "topic": "Statistics",
+   "meaning_en": "How surprising a result would be if nothing were really going on. Small means surprising.",
+   "meaning_ar": "مدى غرابة النتيجة لو لم يكن هناك أي أثر حقيقي. القيمة الصغيرة تعني نتيجة غريبة.",
+   "first_issue": ""
+  },
+  {
+   "english": "paired design",
+   "arabic": "تصميم الأزواج",
+   "topic": "Statistics",
+   "meaning_en": "Comparing two samples from the same person, such as a tumour and its normal tissue.",
+   "meaning_ar": "مقارنة عينتين من الشخص نفسه، مثل الورم ونسيجه الطبيعي.",
+   "first_issue": "01"
+  },
+  {
+   "english": "pathway enrichment",
+   "arabic": "إثراء المسارات",
+   "topic": "Omics",
+   "meaning_en": "Asking whether your list of changed genes holds more genes from a known pathway than chance would give.",
+   "meaning_ar": "السؤال: هل تحوي قائمة جيناتك المتغيرة جينات من مسار معروف أكثر مما تعطيه الصدفة؟",
+   "first_issue": ""
+  },
+  {
+   "english": "PCA",
+   "arabic": "تحليل المكونات الرئيسية",
+   "topic": "Statistics",
+   "meaning_en": "A way to squeeze thousands of measurements into a few axes, so similar samples sit together on a plot.",
+   "meaning_ar": "طريقة لضغط آلاف القياسات في محاور قليلة، فتتجاور العينات المتشابهة على الرسم.",
+   "first_issue": ""
+  },
+  {
+   "english": "PDB",
+   "arabic": "بنك بيانات البروتين",
+   "topic": "Structure",
+   "meaning_en": "The public archive of experimentally solved structures of proteins and nucleic acids.",
+   "meaning_ar": "الأرشيف العام للبنى المحلولة تجريبياً للبروتينات والأحماض النووية.",
+   "first_issue": ""
+  },
+  {
+   "english": "periodic boundary conditions",
+   "arabic": "الحدود الدورية",
+   "topic": "Simulation",
+   "meaning_en": "The simulation box is surrounded by copies of itself, so a molecule leaving one side re-enters from the other.",
+   "meaning_ar": "صندوق المحاكاة محاط بنسخ منه، فالجزيء الذي يخرج من جانب يدخل من الجانب المقابل.",
+   "first_issue": ""
+  },
+  {
+   "english": "pLDDT",
+   "arabic": "pLDDT",
+   "topic": "Structure",
+   "meaning_en": "AlphaFold's confidence for each residue, from 0 to 100. Below 50 usually means disordered or unknown.",
+   "meaning_ar": "ثقة AlphaFold في كل حمض أميني، من 0 إلى 100. ما دون 50 يعني غالباً منطقة غير منتظمة أو غير معروفة.",
+   "first_issue": ""
+  },
+  {
+   "english": "production run",
+   "arabic": "محاكاة الإنتاج",
+   "topic": "Simulation",
+   "meaning_en": "The part of a simulation after equilibration, used for analysis.",
+   "meaning_ar": "جزء المحاكاة بعد الاستقرار، ويُستخدم في التحليل.",
+   "first_issue": ""
+  },
+  {
+   "english": "protein structure",
+   "arabic": "بنية البروتين",
+   "topic": "Structure",
+   "meaning_en": "The 3D position of every atom in a protein.",
+   "meaning_ar": "موقع كل ذرة في البروتين في الأبعاد الثلاثة.",
+   "first_issue": ""
+  },
+  {
+   "english": "radius of gyration",
+   "arabic": "نصف قطر الدوران",
+   "topic": "Simulation",
+   "meaning_en": "How spread out a molecule is around its centre; it rises if a protein unfolds.",
+   "meaning_ar": "مدى انتشار الجزيء حول مركزه؛ يزداد إذا انفرد البروتين.",
+   "first_issue": ""
+  },
+  {
+   "english": "read",
+   "arabic": "قراءة",
+   "topic": "Omics",
+   "meaning_en": "One short piece of sequence produced by a sequencing machine.",
+   "meaning_ar": "قطعة تسلسل قصيرة واحدة يُنتجها جهاز التسلسل.",
+   "first_issue": ""
+  },
+  {
+   "english": "replica",
+   "arabic": "محاكاة مكررة",
+   "topic": "Simulation",
+   "meaning_en": "An independent repeat of the same simulation, started differently, to check that results hold.",
+   "meaning_ar": "تكرار مستقل للمحاكاة نفسها، يبدأ بشكل مختلف، للتحقق من ثبات النتائج.",
+   "first_issue": ""
+  },
+  {
+   "english": "reproducible",
+   "arabic": "قابل للتكرار",
+   "topic": "Computing",
+   "meaning_en": "Anyone can rerun your analysis with your code and data and get the same numbers.",
+   "meaning_ar": "يستطيع أي شخص إعادة تحليلك بكودك وبياناتك والحصول على الأرقام نفسها.",
+   "first_issue": ""
+  },
+  {
+   "english": "RMSD",
+   "arabic": "RMSD",
+   "topic": "Simulation",
+   "meaning_en": "The average distance between two versions of a structure. In MD, how far it drifts from the start.",
+   "meaning_ar": "متوسط المسافة بين نسختين من البنية. في المحاكاة، مقدار ابتعادها عن البداية.",
+   "first_issue": ""
+  },
+  {
+   "english": "RMSF",
+   "arabic": "RMSF",
+   "topic": "Simulation",
+   "meaning_en": "How much each residue wobbles during a simulation.",
+   "meaning_ar": "مقدار اهتزاز كل حمض أميني خلال المحاكاة.",
+   "first_issue": ""
+  },
+  {
+   "english": "RNA-seq",
+   "arabic": "تسلسل الـ RNA",
+   "topic": "Omics",
+   "meaning_en": "Sequencing all the RNA in a sample to measure which genes are active and how much.",
+   "meaning_ar": "تسلسل كل الـ RNA في العينة لقياس أي الجينات نشطة وبأي قدر.",
+   "first_issue": ""
+  },
+  {
+   "english": "thermostat",
+   "arabic": "منظم الحرارة",
+   "topic": "Simulation",
+   "meaning_en": "The algorithm that keeps a simulation at the chosen temperature.",
+   "meaning_ar": "الخوارزمية التي تُبقي المحاكاة عند درجة الحرارة المختارة.",
+   "first_issue": ""
+  },
+  {
+   "english": "time step",
+   "arabic": "الخطوة الزمنية",
+   "topic": "Simulation",
+   "meaning_en": "How far the simulation clock moves at each step, usually 2 femtoseconds.",
+   "meaning_ar": "مقدار تقدم ساعة المحاكاة في كل خطوة، عادة 2 فمتوثانية.",
+   "first_issue": ""
+  },
+  {
+   "english": "topology",
+   "arabic": "الطوبولوجيا",
+   "topic": "Simulation",
+   "meaning_en": "The file that describes every atom, bond and charge in the system for the simulation program.",
+   "meaning_ar": "الملف الذي يصف لبرنامج المحاكاة كل ذرة ورابطة وشحنة في النظام.",
+   "first_issue": ""
+  },
+  {
+   "english": "transcript",
+   "arabic": "نسخة RNA",
+   "topic": "Omics",
+   "meaning_en": "An RNA molecule copied from a gene.",
+   "meaning_ar": "جزيء RNA منسوخ من جين.",
+   "first_issue": ""
+  },
+  {
+   "english": "variant",
+   "arabic": "متغيّر",
+   "topic": "Omics",
+   "meaning_en": "A position where a genome differs from the reference genome.",
+   "meaning_ar": "موقع يختلف فيه جينوم ما عن الجينوم المرجعي.",
+   "first_issue": ""
+  },
+  {
+   "english": "VCF",
+   "arabic": "VCF",
+   "topic": "Computing",
+   "meaning_en": "A table of genetic variants: position, reference base, new base and quality.",
+   "meaning_ar": "جدول للمتغيرات الجينية: الموقع والقاعدة المرجعية والقاعدة الجديدة والجودة.",
+   "first_issue": ""
+  }
+ ]
+}

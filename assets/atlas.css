@@ -1,0 +1,17 @@
+.warnbox{background:#F8E1D6;border-radius:14px;padding:14px 18px;font-size:15.5px;line-height:1.65;margin-top:6px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.toc a{background:var(--paper);border-radius:999px;padding:7px 14px;text-decoration:none;color:var(--ink);font-size:14.5px}
+.toc a:hover{background:var(--ink);color:var(--cream)}
+.acard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin-top:18px;scroll-margin-top:20px}
+.acard h2{margin:0!important;font-size:clamp(22px,2.6vw,28px)}
+.acard .t-ar h2,.acard div.t-ar h2{font-family:"Noto Kufi Arabic",var(--ar)}
+.gene{margin:6px 0 0;color:var(--ink2);font-size:15px}.gene b{font-family:"Geist Mono",ui-monospace,monospace;color:var(--ter)}
+.acard h4{margin:16px 0 6px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ter)}
+.acard .t-ar h4,.acard h4 .t-ar{letter-spacing:0;font-size:15px}
+.acard p{margin:0;font-size:16px;line-height:1.7}.acard div.t-ar p{font-size:17.5px;line-height:1.9}
+.vrow{display:flex;flex-wrap:wrap;gap:8px}
+.vbtn{display:inline-block;background:var(--ink);color:var(--cream);border-radius:999px;padding:8px 16px;text-decoration:none;font:600 14.5px "Geist Mono",ui-monospace,monospace}
+.vbtn .t-ar{font-family:var(--ar)}
+.vbtn:hover{background:var(--ter);color:#fff}
+.anote{margin-top:10px!important;font-size:14px!important;color:var(--ink2)}
+.srcs{margin-top:14px!important;font-size:13.5px!important;color:var(--ink2)}

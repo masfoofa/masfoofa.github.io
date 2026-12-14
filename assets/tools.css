@@ -1,0 +1,54 @@
+.drop{display:grid;gap:6px;place-items:center;text-align:center;border:2px dashed rgba(226,96,59,.5);border-radius:18px;padding:34px 20px;background:#FFFBF5;cursor:pointer;margin-top:6px}
+.drop.over{background:#FBE9DC;border-color:var(--ter)}
+.drop b{font-size:18px}.small{font-size:12.5px}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.flist{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chipf{background:var(--paper);border-radius:999px;padding:5px 12px;font:500 13px "Geist Mono",ui-monospace,monospace}
+.verdict{margin-top:22px;border-radius:16px;padding:16px 20px;font-size:17px}
+.v-ok{background:#EAF0DF}.v-warn{background:#F8E1D6}
+.series{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ser .sh{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.ser h3{margin:0;font-size:18px}.fn{font:500 12px "Geist Mono",ui-monospace,monospace;color:var(--ink2)}
+.plot{width:100%;height:auto;margin:8px 0 4px;direction:ltr}
+.plot .ax{font:11px "Geist",sans-serif;fill:#5A4F47}.plot .lab{font:11px "Geist",sans-serif;fill:#9E3B2C}
+.notes{list-style:none;margin:6px 0 0;padding:0;border:0;display:grid;gap:8px}
+.notes li{display:block;padding:8px 12px;border:0;border-radius:10px;font-size:14.5px;line-height:1.6;background:var(--paper)}
+.notes li .t-ar{font-size:16px;line-height:1.85}
+.notes .n-warn{background:#F8E1D6}.notes .n-ok{background:#EEF3E6}.notes .n-info{background:#F3EEE6}
+.ck{display:grid;gap:4px}
+.ckscore{font-weight:600;margin:0 0 8px}
+.ckrow{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.ckid{font:600 14px "Geist Mono",ui-monospace,monospace;color:var(--ter)}
+.ckrow p{margin:0;font-size:15px;line-height:1.55}.ckrow .t-ar{font-size:16px}
+.ckrow .auto{margin-top:4px;font-size:13.5px;color:var(--bur)}
+.seg{display:inline-flex;background:var(--paper);border-radius:999px;padding:3px;gap:2px}
+.seg button{background:transparent;color:var(--ink);padding:6px 11px;font:500 13px var(--en)}
+.seg button .t-ar{font-size:13.5px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
+.how{margin-top:34px}.how h3{margin:0 0 6px}.how p{margin:0;font-size:15px;line-height:1.7;color:var(--ink2)}.how .t-ar p{font-size:16.5px}
+@media (max-width:860px){.series{grid-template-columns:minmax(0,1fr)}.ckrow{grid-template-columns:34px minmax(0,1fr)}.ckrow .seg{grid-column:2}}
+@media print{.top,.foot,.drop,.btnrow,.lsw,.pagehead .doodle,.how{display:none!important}.card{break-inside:avoid}}
+.errbox,.qbox{width:100%;box-sizing:border-box;border:1.5px solid var(--ink);border-radius:16px;padding:14px 16px;font:14px/1.5 "Geist Mono",ui-monospace,monospace;background:#fff;color:var(--ink);direction:ltr;text-align:left}
+.qbox{border-radius:999px;font-family:var(--en);font-size:16px}
+.res{margin-top:18px;display:grid;gap:10px}
+.found{margin:0;font-weight:600}
+.nomatch{background:var(--paper);border-radius:14px;padding:16px 18px;font-size:15.5px;line-height:1.7}
+.ecard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px;margin-bottom:10px}
+.ecard summary{cursor:pointer;padding:14px 0;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;list-style:none}
+.ecard summary::-webkit-details-marker{display:none}
+.ecard summary code{font:600 14.5px "Geist Mono",ui-monospace,monospace;color:var(--ink);direction:ltr;white-space:normal}
+.etool{font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ter);min-width:70px}
+.ecard[open]{border-color:var(--ter)}
+.ecard h4{margin:4px 0 4px;font-size:15px}.ecard p{margin:0 0 10px;font-size:15.5px;line-height:1.65}.ecard .t-ar{font-size:17px;line-height:1.85}
+.ecard ol{margin:0 0 12px;padding-inline-start:22px;border:0}.ecard li{display:list-item;padding:3px 0;border:0;font-size:15px;line-height:1.6}
+.ecard li code{font:13px "Geist Mono",ui-monospace,monospace;background:var(--paper);padding:1px 6px;border-radius:5px;direction:ltr;unicode-bidi:isolate}
+.lesson{font-size:14px!important}
+#all h3{margin:22px 0 10px;font-size:17px}
+.tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tcard{display:block;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.tcard:hover{border-color:var(--ter);transform:translateY(-2px)}
+.tcard code{font:500 13px "Geist Mono",ui-monospace,monospace;color:var(--ter);background:var(--paper);padding:3px 9px;border-radius:6px}
+.tcard h2{margin:12px 0 6px!important;font-size:24px!important}
+.tcard p{margin:0 0 12px;color:var(--ink2);font-size:15.5px;line-height:1.6}.tcard div.t-ar p{font-size:17px}
+.tcard .go{font-weight:600;color:var(--ter)}
+@media (max-width:760px){.tgrid{grid-template-columns:minmax(0,1fr)}}

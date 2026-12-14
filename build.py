@@ -81,7 +81,7 @@ E404 = HEAD.replace("@@FILTERS@@", FILTERS).format(title="Page not found · Masf
 
 open("index.html", "w").write(INDEX)
 open("404.html", "w").write(E404)
-open("sitemap.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}/</loc></url><url><loc>{BASE}/training/</loc></url><url><loc>{BASE}/training/try/</loc></url><url><loc>{BASE}/issues/01/</loc></url><url><loc>{BASE}/issues/</loc></url><url><loc>{BASE}/glossary/</loc></url><url><loc>{BASE}/protein/</loc></url><url><loc>{BASE}/students/</loc></url></urlset>\n')
+open("sitemap.xml", "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{BASE}/</loc></url><url><loc>{BASE}/training/</loc></url><url><loc>{BASE}/training/try/</loc></url><url><loc>{BASE}/issues/01/</loc></url><url><loc>{BASE}/issues/</loc></url><url><loc>{BASE}/glossary/</loc></url><url><loc>{BASE}/protein/</loc></url><url><loc>{BASE}/students/</loc></url><url><loc>{BASE}/tools/</loc></url><url><loc>{BASE}/tools/report-card/</loc></url><url><loc>{BASE}/tools/gromacs-errors/</loc></url><url><loc>{BASE}/atlas/</loc></url></urlset>\n')
 open("robots.txt", "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 print("built")
 

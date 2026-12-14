@@ -5,7 +5,7 @@ BASE = "https://masfoofa.github.io"
 SUB = "https://masfoofa.substack.com"
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono&family=Noto+Kufi+Arabic:wght@500;600&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">')
-NAV = [("issues/", "Issues", "الأعداد"), ("training/", "Training", "التدريب"), ("glossary/", "Glossary", "المسرد"), ("protein/", "Protein viewer", "عارض البروتين"), ("students/", "Students", "الطلاب")]
+NAV = [("issues/", "Issues", "الأعداد"), ("training/", "Training", "التدريب"), ("tools/", "Tools", "الأدوات"), ("atlas/", "Atlas", "الأطلس"), ("glossary/", "Glossary", "المسرد"), ("students/", "Students", "الطلاب")]
 
 def header(root, current=None, pill=None):
     links = "".join(f'<a href="{root}{h}"{" aria-current=\"page\"" if h == current else ""}>{en}</a>' for h, en, ar in NAV)

@@ -17,7 +17,7 @@ ISSUES = [  # newest first
 def nice(d):
     return datetime.strptime(d, "%Y-%m-%d").strftime("%-d %B %Y")
 
-cards = "".join(f'''<li><a class="icard" href="../{i["url"].split("issues/")[1]}"><span class="num">{i["n"]}</span><div>
+cards = "".join(f'''<li><a class="icard" href="{i["url"].split("issues/")[1]}"><span class="num">{i["n"]}</span><div>
 <span class="date">Issue {i["n"]} · {nice(i["date"])}</span><h2>{i["en"]}</h2><h3 lang="ar" dir="rtl">{i["ar"]}</h3>
 <p>{i["sum_en"]}</p><p lang="ar" dir="rtl">{i["sum_ar"]}</p></div></a></li>''' for i in ISSUES)
 
