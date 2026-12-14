@@ -6,7 +6,7 @@ div.t-ar,p.t-ar{direction:rtl}
 .lsw button[aria-pressed=true]{background:var(--ink);color:var(--cream)}
 .pform,.mform{display:flex;gap:10px}
 #uid,#mut{flex:1;min-width:0;border:1.5px solid var(--ink);border-radius:999px;padding:13px 18px;font:500 16px "Geist Mono",ui-monospace,monospace;background:#fff;color:var(--ink)}
-#uid{text-transform:uppercase}
+
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
 .stage{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;margin-top:20px;align-items:start}
 .modes{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
@@ -65,3 +65,14 @@ html[data-l=ar] .prot .wrap{direction:rtl}
 html[data-l=ar] #uid,html[data-l=ar] #mut,html[data-l=ar] .credit,html[data-l=ar] .mh{direction:ltr}
 html[data-l=ar] .credit{text-align:left}
 .ltrblock{display:block;direction:ltr;text-align:left;font-family:var(--en)}
+.results{margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:8px;display:grid;gap:4px;max-height:360px;overflow:auto}
+.results[hidden]{display:none}
+.rhead{margin:4px 10px 6px;font-size:12.5px;color:var(--ink2)}
+.results .muted{margin:8px 10px}
+.res{display:grid;grid-template-columns:84px minmax(0,1fr);gap:2px 12px;text-align:start;background:transparent;color:var(--ink);border-radius:10px;padding:10px 12px;font:400 15px var(--en)}
+.res:hover,.res:focus{background:var(--paper)}
+.res b{font:600 16px "Geist Mono",ui-monospace,monospace;color:var(--ter);grid-row:span 2;align-self:center}
+.res .rn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.res .ro{font-size:12.5px;color:var(--ink2)}
+.linkb{background:none;color:var(--ter);padding:6px 2px;font-size:14px;text-decoration:underline}
+.linkb[hidden]{display:none}

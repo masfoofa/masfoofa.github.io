@@ -15,10 +15,11 @@ modes = "".join(f'<button class="mode" data-mode="{k}"{" id=\"modeAm\" disabled"
 
 body = f'''<main class="prot"><div class="pagehead"><div><p class="kicker">Protein explainer · مفسّر البروتين</p>
 {L("<h1>See a protein, and understand it.</h1>","<h1>شاهد البروتين، وافهمه.</h1>","div")}
-{L('<p class="sub">Load any protein and we read it for you in plain words: what it does, which parts to trust, where it folds, and what a mutation would touch. In Arabic and English.</p>','<p class="sub">حمّل أي بروتين ونقرؤه لك بكلمات بسيطة: ماذا يفعل، وأي أجزائه نثق بها، وأين ينطوي، وماذا تلامس الطفرة. بالعربية والإنجليزية.</p>',"div")}
+{L('<p class="sub">Search any gene or protein and we read it for you in plain words: what it does, which parts to trust, where it folds, and what a mutation would touch. In Arabic and English.</p>','<p class="sub">ابحث عن أي جين أو بروتين ونقرؤه لك بكلمات بسيطة: ماذا يفعل، وأي أجزائه نثق بها، وأين ينطوي، وماذا تلامس الطفرة. بالعربية والإنجليزية.</p>',"div")}
 <div class="lsw" role="group" aria-label="Language"><button data-l="ar">العربية</button><button data-l="en">English</button></div></div>{protein()}</div>
 <div class="wrap">
-<form id="f" class="pform"><input id="uid" autocomplete="off" spellcheck="false" aria-label="UniProt ID" placeholder="UniProt ID · P04637"><button>{L("Load","حمّل")}</button></form>
+<form id="f" class="pform"><input id="uid" autocomplete="off" spellcheck="false" aria-label="Gene, protein name or UniProt ID" placeholder="TP53 · haemoglobin · P04637 · TP53 R175H"><button>{L("Search","ابحث")}</button></form>
+<div class="results" id="results" hidden></div><button type="button" class="linkb" id="more" hidden>{L("Not this one? See other matches","ليس هذا؟ اعرض نتائج أخرى")}</button>
 <div class="chips">{ex}</div>
 <div class="stage">
  <div class="vcol">

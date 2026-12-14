@@ -23,7 +23,7 @@ function msg(en,ar){$("msg").innerHTML=en?L(en,ar):"";$("msg").hidden=!en}
 async function load(id,mut){
  id=(id||"").trim().toUpperCase();
  if(!/^[A-Z0-9]{6,10}$/.test(id)){msg("That does not look like a UniProt ID (for example P04637).","هذا لا يبدو رقم UniProt (مثال: P04637).");return}
- $("uid").value=id;msg("Loading "+id+"…","جارٍ تحميل "+id+"…");$("panels").hidden=true;
+ if(ACC.test(($("uid").value||"").trim().toUpperCase()))$("uid").value=id;msg("Loading "+id+"…","جارٍ تحميل "+id+"…");$("panels").hidden=true;
  try{
   var r=await fetch("https://alphafold.ebi.ac.uk/api/prediction/"+id);if(!r.ok)throw 0;
   var e=(await r.json())[0];var pdb=await(await fetch(e.pdbUrl)).text();
@@ -202,7 +202,45 @@ function tour(i){step=Math.max(0,Math.min(TOUR.length-1,i));var t=TOUR[step];
  $("tprev").disabled=step===0;$("tnext").disabled=step===TOUR.length-1;}
 
 /* ---------- wiring ---------- */
-$("f").onsubmit=function(ev){ev.preventDefault();load($("uid").value)};
+/* ---------- search by gene, protein name or ID ---------- */
+var ACC=/^([OPQ][0-9][A-Z0-9]{3}[0-9]|[A-NR-Z][0-9]([A-Z][A-Z0-9]{2}[0-9]){1,2})$/;
+var TAXA={9606:["Human","الإنسان"],10090:["Mouse","الفأر"],10116:["Rat","الجرذ"],7955:["Zebrafish","سمك الزرد"],9031:["Chicken","الدجاج"]};
+var stimer=null,tok=0;
+function splitQ(t){var p=t.trim().split(/\s+/);var mut=p.length>1&&/^(p\.)?[A-Za-z]{0,3}\d+[A-Za-z]{0,3}$/.test(p[p.length-1])?p.pop():"";return{q:p.join(" "),mut:mut}}
+async function search(q){
+ var e=encodeURIComponent(q.replace(/"/g,""));
+ var url="https://rest.uniprot.org/uniprotkb/search?format=json&size=12&fields=accession,gene_primary,protein_name,organism_name,organism_id,length&query="+
+  encodeURIComponent('(gene_exact:"'+q+'" OR gene:"'+q+'" OR protein_name:"'+q+'") AND reviewed:true');
+ var r=await fetch(url);if(!r.ok)throw 0;var j=await r.json();
+ var up=q.toUpperCase();
+ return(j.results||[]).map(function(x){var g=x.genes&&x.genes[0]&&x.genes[0].geneName?x.genes[0].geneName.value:"";
+  var pd=x.proteinDescription||{},n=(pd.recommendedName&&pd.recommendedName.fullName.value)||(pd.submissionNames&&pd.submissionNames[0].fullName.value)||"";
+  var tx=x.organism?x.organism.taxonId:0;
+  return{acc:x.primaryAccession,gene:g,name:n,org:x.organism?x.organism.scientificName:"",tx:tx,len:x.sequence?x.sequence.length:"",
+   rank:(g.toUpperCase()===up?0:10)+(tx===9606?0:TAXA[tx]?3:6)}}).sort(function(a,b){return a.rank-b.rank})}
+function showResults(list,q,mut){
+ var box=$("results");
+ if(!list.length){box.innerHTML='<p class="muted">'+L("No reviewed protein found for “"+esc(q)+"”. Try the official gene symbol (e.g. TP53) or a UniProt ID.","لم نجد بروتيناً موثقاً لـ «"+esc(q)+"». جرّب رمز الجين الرسمي (مثل TP53) أو رقم UniProt.")+'</p>';box.hidden=false;return}
+ box.innerHTML='<p class="rhead">'+L("Matches from UniProt (reviewed). Human first.","نتائج من UniProt (الموثقة). الإنسان أولاً.")+'</p>'+list.map(function(x){var t=TAXA[x.tx];
+  return'<button type="button" class="res" data-acc="'+x.acc+'" data-mut="'+esc(mut)+'"><b>'+esc(x.gene||x.acc)+'</b><span class="rn">'+esc(x.name)+'</span><span class="ro">'+(t?L(t[0],t[1]):'<i>'+esc(x.org)+'</i>')+' · '+x.acc+' · '+x.len+' aa</span></button>'}).join("");
+ box.hidden=false;
+ box.querySelectorAll(".res").forEach(function(b){b.onclick=function(){box.hidden=true;load(b.dataset.acc,b.dataset.mut)}});
+}
+async function go(text,auto){
+ var t=splitQ(text||"");if(!t.q)return;
+ if(ACC.test(t.q.toUpperCase())){tok++;$("results").hidden=true;return load(t.q,t.mut)}
+ var my=++tok;$("results").hidden=false;$("results").innerHTML='<p class="muted">'+L("Searching…","جارٍ البحث…")+'</p>';
+ try{var list=await search(t.q);if(my!==tok)return;
+  var exact=list.filter(function(x){return x.rank===0});
+  if(auto&&exact.length===1){showResults(list,t.q,t.mut);$("results").hidden=true;$("more").hidden=false;return load(exact[0].acc,t.mut)}
+  if(auto&&exact.length&&exact[0].tx===9606&&(exact.length<2||exact[1].tx!==9606)){showResults(list,t.q,t.mut);$("results").hidden=true;$("more").hidden=list.length<2;return load(exact[0].acc,t.mut)}
+  showResults(list,t.q,t.mut)}
+ catch(e){$("results").innerHTML='<p class="muted">'+L("Search is unavailable right now. You can still type a UniProt ID.","البحث غير متاح الآن. يمكنك كتابة رقم UniProt.")+'</p>'}
+}
+$("f").onsubmit=function(ev){ev.preventDefault();clearTimeout(stimer);$("more").hidden=true;go($("uid").value,true)};
+$("uid").addEventListener("input",function(){clearTimeout(stimer);var v=$("uid").value;$("more").hidden=true;
+ if(splitQ(v).q.length<2||ACC.test(splitQ(v).q.toUpperCase())){tok++;$("results").hidden=true;return}stimer=setTimeout(function(){go(v,false)},400)});
+$("more").onclick=function(){$("results").hidden=!$("results").hidden};
 document.querySelectorAll("[data-id]").forEach(function(b){b.onclick=function(){load(b.dataset.id,b.dataset.mut||"")}});
 document.querySelectorAll("[data-mode]").forEach(function(b){b.onclick=function(){setMode(b.dataset.mode)}});
 $("mf").onsubmit=function(ev){ev.preventDefault();mutate($("mut").value)};
